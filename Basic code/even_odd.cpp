@@ -11,4 +11,4 @@ int  main()
     else {
         cout<<"odd";
     }
-    }
+    
