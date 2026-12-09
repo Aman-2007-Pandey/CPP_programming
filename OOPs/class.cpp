@@ -13,10 +13,8 @@ public:
         cout << "Roll Number: " << rollNo << endl;
     }
 };
-
 int main()
-{
-    
+{ 
     Student s1;
 
     
