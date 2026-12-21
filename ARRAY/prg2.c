@@ -17,9 +17,6 @@ for(int i=0;i<5;i++)
 }
 for(int i=0;i<5;i++){
     sum[i]= a[i]+b[i];
-
-
-
 }
 printf("sum of array:\n");
 for(int i = 0;i<5;i++)
@@ -27,6 +24,4 @@ for(int i = 0;i<5;i++)
     printf("%d", sum[i]);
 }
 return 0;
-
-
 }
