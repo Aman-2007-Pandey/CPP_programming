@@ -17,7 +17,7 @@ int main()
     if(isprime(n)){
         cout<<"it is prime"<<endl;
     }
-    else 
+    else
     {
         cout<<"not prime"<<endl;
     }
